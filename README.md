@@ -4,6 +4,10 @@
 
 A Python CLI that converts Linux and Docker configuration evidence into a repeatable report. Each control shows whether the evidence passed, failed or was unavailable. The bundled fixture demonstrates the report and CI exit codes.
 
+![Formatted sample report showing five passed checks and the expected failed kernel log control](docs/screenshots/audit.jpg)
+
+*Visual summary of the CLI output for `examples/evidence.json`. The sample intentionally fails one control. The tool writes Markdown or JSON.*
+
 ## Architecture
 
 ```mermaid
